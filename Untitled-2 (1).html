@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amigos &mdash; Recuerdos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --negro: #000000;
+    --negro-suave: #0d0d0d;
+    --gris: #1a1a1a;
+    --blanco: #ffffff;
+    --blanco-suave: #e0e0e0;
+    --dorado: #c9a84c;
+    --dorado-oscuro: #8a6e2f;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background-color: var(--negro);
+    color: var(--blanco);
+    font-family: 'Raleway', sans-serif;
+    font-weight: 300;
+  }
+
+  /* NAVEGACIÓN */
+  nav {
+    background-color: var(--negro-suave);
+    border-bottom: 1px solid var(--dorado);
+    padding: 14px 0;
+    text-align: center;
+  }
+  nav a {
+    color: var(--blanco-suave);
+    text-decoration: none;
+    margin: 0 24px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    transition: color 0.2s;
+  }
+  nav a:hover { color: var(--dorado); }
+
+  /* HEADER MARQUEE */
+  .header-block {
+    border: 1px solid #222;
+    border-top: none;
+    padding: 28px 10px 20px;
+    text-align: center;
+    background-color: var(--negro);
+  }
+  .header-block marquee h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 700;
+    color: var(--blanco);
+    letter-spacing: 6px;
+    text-transform: uppercase;
+  }
+  .header-block .subtitulo {
+    margin-top: 10px;
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: var(--dorado);
+    text-transform: uppercase;
+  }
+
+  /* DIVISOR */
+  .divisor {
+    border: none;
+    border-top: 1px solid var(--dorado-oscuro);
+    margin: 0;
+  }
+
+  /* GALERÍA */
+  .galeria-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #222;
+    border-top: none;
+  }
+  .galeria-tabla .titulo-galeria {
+    padding: 20px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--blanco);
+    letter-spacing: 2px;
+    border: 1px solid #222;
+    background-color: var(--negro-suave);
+    text-transform: uppercase;
+  }
+  .galeria-tabla .celda-foto {
+    width: 25%;
+    height: 180px;
+    border: 1px solid #222;
+    text-align: center;
+    vertical-align: middle;
+    padding: 6px;
+    background-color: var(--negro);
+  }
+  .galeria-tabla .celda-foto img {
+    max-width: 100%;
+    max-height: 165px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .placeholder-foto {
+    width: 100%;
+    height: 100%;
+    min-height: 160px;
+    border: 1px dashed #2a2a2a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3a3a3a;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* NOTA AL PIE */
+  .nota {
+    text-align: center;
+    padding: 30px;
+    border: 1px solid #222;
+    border-top: none;
+    background-color: var(--negro-suave);
+  }
+  .nota p {
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--dorado);
+  }
+  .linea-dorada {
+    width: 60px;
+    border: none;
+    border-top: 1px solid var(--dorado);
+    margin: 12px auto 0;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- NAVEGACIÓN -->
+<nav>
+  <a href="../Untitled-1.html">Inicio</a>
+  <a href="../Untitled-2.html">Amigos</a>
+  <a href="../Untitled-3.html">Especiales</a>
+</nav>
+
+<!-- TÍTULO -->
+<div class="header-block">
+  <marquee scrollamount="4">
+    <h1>Recuerdos Amigos</h1>
+  </marquee>
+  <p class="subtitulo">Personas que no se olvidan</p>
+</div>
+
+<hr class="divisor">
+
+<!-- GALERÍA -->
+<table class="galeria-tabla">
+  <tr>
+    <td colspan="4" class="titulo-galeria">Galería</td>
+  </tr>
+
+  <!-- Fila 1 -->
+  <tr>
+    <td class="celda-foto"><div class="placeholder-foto"><img src="fotos/p2/20240923_174636.jpg" width="4000" height="2252" alt=""/></div></td>
+    <td class="celda-foto"><div class="placeholder-foto"></div></td>
+    <td class="celda-foto"><div class="placeholder-foto"></div></td>
+    <td class="celda-foto"><div class="placeholder-foto"><img src="fotos/p2/20240923_174636.jpg" width="4000" height="2252" alt=""/></div></td>
+  </tr>
+
+  <!-- Fila 2 -->
+  <tr>
+    <td class="celda-foto"><div class="placeholder-foto"><img src="fotos/p2/20240923_174636 (1).jpg" width="4000" height="2252" alt=""/></div></td>
+    <td class="celda-foto"><div class="placeholder-foto"><img src="fotos/p2/20240923_185544.jpg" width="4000" height="2252" alt=""/></div></td>
+    <td class="celda-foto"><div class="placeholder-foto"><img src="fotos/p2/20241021_182803.jpg" width="3216" height="1488" alt=""/></div></td>
+    <td class="celda-foto"><div class="placeholder-foto"><img src="fotos/p2/20240923_185544.jpg" width="4000" height="2252" alt=""/>
+    </div></td>
+  </tr>
+</table>
+
+<!-- NOTA AL PIE -->
+<div class="nota">
+  <p>Los que estuvieron desde el principio</p>
+  <hr class="linea-dorada">
+</div>
+
+</body>
+</html>
